@@ -1,0 +1,98 @@
+# Ship Odds for GitHub milestones
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Munim, Inc. Written by AI agents working for MV2 of Munim, Inc.
+name: 'Ship Odds milestone forecast'
+description: 'Odds a milestone ships by its due date, from your closed issues, with a self-check and corrected promise dates.'
+author: 'MV2 of Munim, Inc.'
+branding:
+  icon: 'target'
+  color: 'blue'
+inputs:
+  milestone:
+    description: 'Milestone title or number. Its open issues are the work left, and its due date is the target unless target-date is set.'
+    required: false
+    default: ''
+  target-date:
+    description: 'Target date, YYYY-MM-DD (UTC). Overrides the milestone due date.'
+    required: false
+    default: ''
+  remaining:
+    description: 'Number of items left, instead of counting a milestone.'
+    required: false
+    default: ''
+  label:
+    description: 'Only count issues with this label (comma-separated labels must all match), for both history and open items.'
+    required: false
+    default: ''
+  window-days:
+    description: 'Days of recent history to sample throughput from (14-365).'
+    required: false
+    default: '90'
+  include-pull-requests:
+    description: 'Also count merged pull requests as finished work (true/false).'
+    required: false
+    default: 'false'
+  fail-below:
+    description: 'Fail the step if the chance of making the target date is below this (for example 0.7 or 70). Empty means never fail.'
+    required: false
+    default: ''
+  repository:
+    description: 'Repository to forecast, owner/name.'
+    required: false
+    default: ${{ github.repository }}
+  token:
+    description: 'Token with read access to issues. The default github.token is enough for the current repository.'
+    required: false
+    default: ${{ github.token }}
+outputs:
+  ok:
+    description: 'true if a forecast could be made.'
+    value: ${{ steps.shipodds.outputs.ok }}
+  remaining:
+    description: 'Open items counted.'
+    value: ${{ steps.shipodds.outputs.remaining }}
+  target-date:
+    description: 'Target date used (YYYY-MM-DD), or empty.'
+    value: ${{ steps.shipodds.outputs.target-date }}
+  probability:
+    description: 'Raw chance (0-1) that every open item is closed by the target date.'
+    value: ${{ steps.shipodds.outputs.probability }}
+  corrected-probability:
+    description: 'The same chance corrected by the repository''s own forecast record (for reference).'
+    value: ${{ steps.shipodds.outputs.corrected-probability }}
+  date-50:
+    description: 'Raw 50% finish date.'
+    value: ${{ steps.shipodds.outputs.date-50 }}
+  date-85:
+    description: 'Raw 85% finish date.'
+    value: ${{ steps.shipodds.outputs.date-85 }}
+  date-95:
+    description: 'Raw 95% finish date.'
+    value: ${{ steps.shipodds.outputs.date-95 }}
+  promise-date-85:
+    description: '85% promise date corrected by the repository''s own record (empty if not enough history).'
+    value: ${{ steps.shipodds.outputs.promise-date-85 }}
+  promise-date-95:
+    description: '95% promise date corrected by the repository''s own record.'
+    value: ${{ steps.shipodds.outputs.promise-date-95 }}
+  gate-passed:
+    description: 'true or false when fail-below is set, else empty.'
+    value: ${{ steps.shipodds.outputs.gate-passed }}
+runs:
+  using: 'composite'
+  steps:
+    - id: shipodds
+      shell: bash
+      env:
+        SO_MILESTONE: ${{ inputs.milestone }}
+        SO_TARGET_DATE: ${{ inputs.target-date }}
+        SO_REMAINING: ${{ inputs.remaining }}
+        SO_LABEL: ${{ inputs.label }}
+        SO_WINDOW_DAYS: ${{ inputs.window-days }}
+        SO_INCLUDE_PRS: ${{ inputs.include-pull-requests }}
+        SO_FAIL_BELOW: ${{ inputs.fail-below }}
+        SO_REPOSITORY: ${{ inputs.repository }}
+        SO_TOKEN: ${{ inputs.token }}
+      run: |
+        PY="$(command -v python3 || command -v python)"
+        "$PY" "$GITHUB_ACTION_PATH/shipodds.py" --github-action
