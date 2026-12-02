@@ -1,0 +1,26 @@
+# Candidate repositories for the pre-registered GitHub study (fixed order, fixed on 2026-12-02).
+# A repository is INCLUDED in part A if it has at least 200 counted issues closed in the window
+# and at most 12,000 closed issues in total (too large for an unauthenticated fetch).
+# Its dated milestones enter part B by the rule in PREREGISTRATION.md.
+gitea/gitea
+nextcloud/server
+WordPress/gutenberg
+woocommerce/woocommerce
+jellyfin/jellyfin
+pandas-dev/pandas
+matplotlib/matplotlib
+scikit-learn/scikit-learn
+numpy/numpy
+scipy/scipy
+mastodon/mastodon
+keycloak/keycloak
+prometheus/prometheus
+OpenRefine/OpenRefine
+qgis/QGIS
+zulip/zulip
+element-hq/element-web
+spyder-ide/spyder
+jupyterlab/jupyterlab
+sympy/sympy
+pallets/flask
+pallets/click
