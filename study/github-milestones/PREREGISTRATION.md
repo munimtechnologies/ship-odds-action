@@ -53,3 +53,11 @@ If P4 holds and P5 holds, the Action keeps its design (raw odds as headline, cor
 ## Compute
 
 One job: `python -m unittest -v test_github_study`, then `fetch_github.py` (budget 135 minutes, cached under the `gh-milestones` data key), then `analyze.py`. If the fetch is not complete, the same job is filed again as the next version and resumes from the cache.
+
+## Dated notes
+
+**2026-12-02, about 16:00 UTC: compute only. Added before any data was fetched; the code, data rules, model, predictions and grading do not change.**
+
+1. **A second run of the same code.** The compute job was still queued (research jobs go first in the shared queue). So the same files at commit `20657b792ef727ce0df4caa9b5ea3cdf2fc3cb37` (`fetch_github.py`, `analyze.py`, `test_github_study.py`, `repos.txt`, with `shipodds.py` from tag v0.1.0) are also run on MV2's Dell desktop. That run uses the same unauthenticated public API (token variables cleared in its window), a separate cache, a 600-minute fetch budget instead of 135 (the budget only decides whether one pass is enough; it changes nothing else) and `--today 2026-12-01`. The Dell run is started only after this note is public.
+2. **Which run is graded.** The first run whose fetch is complete is graded, and its files are published. If the other run also completes, it is reported as a reproduction check: per-repository closed and counted issue totals, eligible milestones and P1 to P6 from both runs, with every difference listed, and no re-grading.
+3. **A known limit, written down before the data.** GitHub's API can return a milestone's `due_on` up to one day before the date shown in its web interface (a time-zone quirk when due dates are set). `analyze.py` takes the UTC day of `due_on` as the due date, so "all closed by the due date" may be up to one day stricter than GitHub's own display. The +7-day and +30-day measures are reported for this reason too. Results will say so, and the code is not changed.
