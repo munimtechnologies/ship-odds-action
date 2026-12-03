@@ -7,10 +7,11 @@
 Monte Carlo delivery odds from a repository's own closed issues, a replay of
 how often those odds came true on the repository's past year, and "promise
 dates" corrected by that record. Same model as MV2's Jira app Ship Odds
-(https://github.com/munimtechnologies/ship-odds), whose pre-registered study
-on 53 public Jira projects found that raw 85% dates come true less often than
-claimed, and that this correction repairs the 85% promise date (but not the
-single-date odds, so the headline number stays raw).
+(https://github.com/munimtechnologies/ship-odds). Pre-registered tests on 53
+public Jira projects and on 18 well-known GitHub repositories found that raw
+85% statements come true less often than claimed, and that this correction
+repairs the 85% promise (but not the single-date odds, so the headline number
+stays raw).
 
 Standard library only (Python 3.8+). Runs as a GitHub Action (action.yml) or
 from the command line:
@@ -36,7 +37,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 DAY_S = 86400
 #: Fewest replayed past forecasts before the promise dates are corrected.
@@ -60,10 +61,12 @@ LIMITS = {
     "milestone_pages": 10,
 }
 
-STUDY_URL = "https://github.com/munimtechnologies/ship-odds/blob/main/study/GRADING.md"
+STUDY_URL = "https://github.com/munimtechnologies/ship-odds-action/blob/main/study/github-milestones/GRADING.md"
+JIRA_STUDY_URL = "https://github.com/munimtechnologies/ship-odds/blob/main/study/GRADING.md"
 REPO_URL = "https://github.com/munimtechnologies/ship-odds-action"
 REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+LINK_NEXT_RE = re.compile(r'<([^>]+)>\s*;\s*rel="?next"?')
 
 
 class UsageError(Exception):
@@ -514,6 +517,16 @@ def _api_message(body):
         return ""
 
 
+def next_link(link_header, api):
+    """The rel="next" URL of a GitHub Link header, only if it points at the same API host."""
+    if not link_header:
+        return None
+    for m in LINK_NEXT_RE.finditer(str(link_header)):  # URLs may contain commas, so no split
+        url = m.group(1).strip()
+        return url if url.startswith(api.rstrip("/") + "/") else None
+    return None
+
+
 class GitHub:
     """Minimal read-only GitHub REST client. `transport(url, headers)` -> (status, headers, body)."""
 
@@ -524,9 +537,13 @@ class GitHub:
         self.sleep = sleep
         self.requests = 0
 
-    def get(self, path, params=None):
+    def _url(self, path, params=None):
         query = urllib.parse.urlencode(params or {})
-        url = self.api + path + ("?" + query if query else "")
+        return self.api + path + ("?" + query if query else "")
+
+    def fetch(self, url):
+        """GET an absolute API URL. Returns (data, headers with lower-case names)."""
+        path = urllib.parse.urlparse(url).path or url
         headers = {
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
@@ -558,12 +575,50 @@ class GitHub:
         if status is None or status >= 400:
             raise GitHubError(f"GitHub returned {status} for {path}: {_api_message(body)}", status)
         text = body.decode("utf-8") if body else "null"
-        return json.loads(text)
+        return json.loads(text), lower
+
+    def get(self, path, params=None):
+        return self.fetch(self._url(path, params))[0]
+
+    def get_page(self, path=None, params=None, url=None):
+        """One page of a list. Returns (data, server_sent_a_link_header, next_url_or_None).
+
+        GitHub refuses page numbers deep into large lists (HTTP 422, "use cursor
+        based pagination"), so the caller follows the Link header's rel="next"
+        URL, which carries GitHub's own cursor, whenever one is given.
+        """
+        data, lower = self.fetch(url or self._url(path, params))
+        link = lower.get("link")
+        return data, bool(link), next_link(link, self.api)
 
 
 def _repo_path(repo):
     owner, name = repo.split("/", 1)
     return f"/repos/{urllib.parse.quote(owner)}/{urllib.parse.quote(name)}"
+
+
+def _list_pages(gh, path, params, max_pages, what):
+    """Yield (page_number, batch, more_after_this) through a GitHub list.
+
+    Follows rel="next" links when the server sends a Link header; uses page
+    numbers only for servers that send no Link header at all.
+    """
+    per_page = int(params.get("per_page", 30))
+    url = None
+    page = 1
+    while page <= max_pages:
+        if url:
+            batch, has_link, nxt = gh.get_page(url=url)
+        else:
+            batch, has_link, nxt = gh.get_page(path, dict(params, page=page))
+        if not isinstance(batch, list):
+            raise GitHubError(f"Unexpected reply from GitHub when listing {what}.")
+        more = bool(nxt) or (not has_link and len(batch) >= per_page)
+        yield page, batch, more
+        if not more:
+            return
+        url = nxt
+        page += 1
 
 
 def done_time(item, include_prs=False):
@@ -581,21 +636,33 @@ def done_time(item, include_prs=False):
 
 
 def fetch_done_days(gh, repo, since_day, label=None, include_prs=False, limit=LIMITS["history_items"]):
-    """UTC days on which items were finished since since_day. Returns (days, truncated)."""
+    """UTC days on which items were finished since since_day. Returns (days, truncated).
+
+    truncated is True when more than `limit` items were listed, or when GitHub
+    refused to page further (HTTP 422); the days read so far are returned.
+    """
     per_page = LIMITS["per_page"]
     max_pages = max(1, limit // per_page)
     days = []
     truncated = False
     since_iso = day_to_iso(since_day) + "T00:00:00Z"
-    page = 1
+    params = {"state": "closed", "since": since_iso, "sort": "updated", "direction": "desc",
+              "per_page": per_page}
+    if label:
+        params["labels"] = label
+    pages = _list_pages(gh, _repo_path(repo) + "/issues", params, max_pages, "closed issues")
+    pages_read = 0
     while True:
-        params = {"state": "closed", "since": since_iso, "sort": "updated", "direction": "desc",
-                  "per_page": per_page, "page": page}
-        if label:
-            params["labels"] = label
-        batch = gh.get(_repo_path(repo) + "/issues", params)
-        if not isinstance(batch, list):
-            raise GitHubError("Unexpected reply from GitHub when listing closed issues.")
+        try:
+            page, batch, more = next(pages)
+        except StopIteration:
+            break
+        except GitHubError as e:
+            if e.status == 422 and pages_read:
+                truncated = True  # GitHub would not page deeper; keep what was read
+                break
+            raise
+        pages_read += 1
         for item in batch:
             t = done_time(item, include_prs)
             if not t:
@@ -606,12 +673,9 @@ def fetch_done_days(gh, repo, since_day, label=None, include_prs=False, limit=LI
                 continue
             if d >= since_day:
                 days.append(d)
-        if len(batch) < per_page:
-            break
-        if page >= max_pages:
+        if more and page >= max_pages:
             truncated = True
             break
-        page += 1
     return days, truncated
 
 
@@ -619,14 +683,10 @@ def find_milestone(gh, repo, spec):
     """Milestone by exact title, case-insensitive title, or number."""
     spec = str(spec).strip()
     found = []
-    for page in range(1, LIMITS["milestone_pages"] + 1):
-        batch = gh.get(_repo_path(repo) + "/milestones",
-                       {"state": "all", "per_page": LIMITS["per_page"], "page": page})
-        if not isinstance(batch, list):
-            raise GitHubError("Unexpected reply from GitHub when listing milestones.")
+    for _page, batch, _more in _list_pages(gh, _repo_path(repo) + "/milestones",
+                                           {"state": "all", "per_page": LIMITS["per_page"]},
+                                           LIMITS["milestone_pages"], "milestones"):
         found.extend(batch)
-        if len(batch) < LIMITS["per_page"]:
-            break
     for rule in (lambda m: m.get("title") == spec,
                  lambda m: str(m.get("title", "")).lower() == spec.lower(),
                  lambda m: spec.isdigit() and m.get("number") == int(spec)):
@@ -641,24 +701,17 @@ def find_milestone(gh, repo, spec):
 def count_open(gh, repo, milestone_number, label=None, include_prs=False, limit=LIMITS["open_items"]):
     """Open items in a milestone. Returns (count, numbers, truncated)."""
     numbers = []
-    per_page = LIMITS["per_page"]
-    page = 1
-    while True:
-        params = {"milestone": milestone_number, "state": "open", "per_page": per_page, "page": page}
-        if label:
-            params["labels"] = label
-        batch = gh.get(_repo_path(repo) + "/issues", params)
-        if not isinstance(batch, list):
-            raise GitHubError("Unexpected reply from GitHub when listing open issues.")
+    params = {"milestone": milestone_number, "state": "open", "per_page": LIMITS["per_page"]}
+    if label:
+        params["labels"] = label
+    max_pages = limit // LIMITS["per_page"] + 10  # pull requests share the pages
+    for _page, batch, _more in _list_pages(gh, _repo_path(repo) + "/issues", params, max_pages, "open issues"):
         for item in batch:
             if "pull_request" in item and not include_prs:
                 continue
             numbers.append(item.get("number"))
             if len(numbers) >= limit:
                 return len(numbers), numbers, True
-        if len(batch) < per_page:
-            break
-        page += 1
     return len(numbers), numbers, False
 
 
@@ -713,12 +766,13 @@ def run(cfg, gh, now):
     pits = None
     calib = None
     if truncated:
-        warnings.append(f"More than {LIMITS['history_items']} items were closed in the past year, so the "
-                        "track record was not replayed and the promise dates are not corrected.")
+        warnings.append(f"The whole past year of closed items could not be read (more than {LIMITS['history_items']} "
+                        "listed, or GitHub stopped paging), so the track record was not replayed and the promise "
+                        "dates are not corrected.")
         history_start = today - window
         done_days, truncated2 = fetch_done_days(gh, repo, history_start, label, include_prs)
         if truncated2:
-            warnings.append(f"Read only {LIMITS['history_items']} closed items; throughput may be understated.")
+            warnings.append("Not every closed item in the sampling window could be read; throughput may be understated.")
     else:
         pits = pit_history(done_days, today, since, window, pit_h)["pits"]
         calib = hindcast(done_days, today, since, window, pit_h)
@@ -823,8 +877,9 @@ def render_markdown(report):
                     f"(15% if the model were right).")
             if c.get("probability") is not None:
                 line += (f" Corrected chance for the target date: {pct(c['probability'])}, shown for reference: in "
-                         f"our [pre-registered study]({STUDY_URL}) the correction repaired 85% promise dates but did "
-                         "not make single-date odds more accurate, so the headline stays raw.")
+                         f"our pre-registered studies ([GitHub]({STUDY_URL}), [Jira]({JIRA_STUDY_URL})) the "
+                         "correction repaired 85% promises but did not make single-date odds more accurate, so the "
+                         "headline stays raw.")
             lines.append(line)
         else:
             lines.append("| Promise dates (corrected) | not corrected: too little replayable history | | |")

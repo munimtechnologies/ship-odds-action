@@ -18,6 +18,8 @@ import shipodds as so  # noqa: E402
 
 NOW = so.parse_time("2026-11-27T12:00:00Z")
 TODAY = so.day_index(NOW)
+DEEP_PAGE_422 = json.dumps({"message": "Pagination with the page parameter is not supported for large datasets, "
+                                       "please use cursor based pagination (after/before)"}).encode()
 
 
 class FakeGitHub:
@@ -48,6 +50,44 @@ class FakeGitHub:
         page = int(q.get("page", 1))
         per = int(q.get("per_page", 30))
         return 200, {}, json.dumps(data[(page - 1) * per:page * per]).encode()
+
+
+class CursorFake:
+    """Like GitHub on a large list: Link headers carry an opaque `after` cursor,
+    and page numbers past 2 are refused with HTTP 422 (as GitHub does deep into big lists)."""
+
+    def __init__(self, items, no_links=False, foreign=False):
+        self.items = items
+        self.no_links = no_links
+        self.foreign = foreign
+        self.urls = []
+
+    def __call__(self, url, headers):
+        self.urls.append(url)
+        parsed = urllib.parse.urlparse(url)
+        q = dict(urllib.parse.parse_qsl(parsed.query))
+        if parsed.path != "/repos/acme/app/issues":
+            return 404, {}, b'{"message": "Not Found"}'
+        per = int(q.get("per_page", 30))
+        if "after" in q:
+            start = int(q["after"][1:])
+        else:
+            page = int(q.get("page", 1))
+            if page > 2:
+                return 422, {}, DEEP_PAGE_422
+            start = (page - 1) * per
+        batch = self.items[start:start + per]
+        hdrs = {}
+        if not self.no_links:
+            first = '<https://api.github.com/repos/acme/app/issues?page=1>; rel="first"'
+            end = start + per
+            if end < len(self.items):
+                host = "https://evil.example" if self.foreign else "https://api.github.com"
+                nxt = f"{host}/repos/acme/app/issues?per_page={per}&state=closed&after=c{end}"
+                hdrs["Link"] = f'<{nxt}>; rel="next", {first}'
+            else:
+                hdrs["Link"] = first
+        return 200, hdrs, json.dumps(batch).encode()
 
 
 def iso_at(day, hour=15):
@@ -275,6 +315,50 @@ class TestGitHub(unittest.TestCase):
         so.GitHub(token="abc", transport=capture).get("/x")
         self.assertEqual(seen["Authorization"], "Bearer abc")
         self.assertTrue(seen["User-Agent"].startswith("ship-odds-action/"))
+
+
+class TestCursorPagination(unittest.TestCase):
+    """v0.1.1: GitHub refuses page numbers deep into large lists (seen on pallets/click, 2026-12-02)."""
+
+    def test_next_link_parsing(self):
+        api = "https://api.github.com"
+        hdr = ('<https://api.github.com/repositories/1/issues?per_page=100&after=Y3Vyc29y>; rel="next", '
+               '<https://api.github.com/repositories/1/issues?per_page=100>; rel="first"')
+        self.assertEqual(so.next_link(hdr, api), "https://api.github.com/repositories/1/issues?per_page=100&after=Y3Vyc29y")
+        self.assertIsNone(so.next_link('<https://api.github.com/x?page=1>; rel="first"', api))
+        self.assertIsNone(so.next_link("", api))
+        self.assertIsNone(so.next_link(None, api))
+        self.assertIsNone(so.next_link('<https://evil.example/x?after=1>; rel="next"', api))
+
+    def test_follows_cursor_links_past_the_page_limit(self):
+        fake = CursorFake(fake_repo().closed)
+        days, truncated = so.fetch_done_days(client(fake), "acme/app", TODAY - 365)
+        self.assertFalse(truncated)
+        self.assertEqual(len(days), 365)
+        self.assertEqual(len(fake.urls), 5)
+        self.assertTrue(all("after=" in u for u in fake.urls[1:]))
+        self.assertFalse(any("page=3" in u for u in fake.urls))
+
+    def test_deep_page_refusal_keeps_what_was_read(self):
+        fake = CursorFake(fake_repo().closed, no_links=True)
+        days, truncated = so.fetch_done_days(client(fake), "acme/app", TODAY - 365)
+        self.assertTrue(truncated)
+        self.assertEqual(len(days), 200)
+        self.assertEqual(len(fake.urls), 3)
+
+    def test_first_page_error_is_still_raised(self):
+        gh = so.GitHub(transport=lambda u, h: (422, {}, DEEP_PAGE_422), sleep=lambda s: None)
+        with self.assertRaises(so.GitHubError) as ctx:
+            so.fetch_done_days(gh, "acme/app", TODAY - 365)
+        self.assertEqual(ctx.exception.status, 422)
+
+    def test_never_follows_a_link_to_another_host(self):
+        fake = CursorFake(fake_repo().closed, foreign=True)
+        days, truncated = so.fetch_done_days(client(fake), "acme/app", TODAY - 365)
+        self.assertEqual(len(fake.urls), 1)
+        self.assertFalse(any("evil.example" in u for u in fake.urls))
+        self.assertEqual(len(days), 100)
+        self.assertFalse(truncated)
 
 
 class TestRun(unittest.TestCase):
