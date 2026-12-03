@@ -1,0 +1,214 @@
+{
+ "window": [
+  "2024-12-01",
+  "2026-11-30"
+ ],
+ "milestoneDue": [
+  "2023-12-01",
+  "2026-10-31"
+ ],
+ "maxIssues": 12000,
+ "minMilestoneIssues": 5,
+ "repos": {
+  "gitea/gitea": {
+   "status": "failed",
+   "error": "RuntimeError('GitHub returned 422 for https://api.github.com/search/issues?q=repo%3Agitea%2Fgitea+is%3Aissue+is%3Aclosed+closed%3A2024-12-01..2026-11-30&per_page=100&page=1: b\\'{\"message\":\"Validation Failed\",\"errors\":[{\"message\":\"The listed users and repositories cannot be searched either because the resources do not exist or you do not have permission to view them.\",\"resource\":\"Search\",\"field\":\"q\",\"code\":\"invalid\"}],\"documentation_url\":\"https://docs.github.com/v3/search/\"\\'')",
+   "requestsSoFar": 1,
+   "minutesSoFar": 0.0
+  },
+  "nextcloud/server": {
+   "status": "complete",
+   "closedTotal": 2372,
+   "closedRead": 2372,
+   "milestones": 358,
+   "eligibleMilestones": 10,
+   "requestsSoFar": 144,
+   "minutesSoFar": 17.5
+  },
+  "WordPress/gutenberg": {
+   "status": "complete",
+   "closedTotal": 7505,
+   "closedRead": 7505,
+   "milestones": 290,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 317,
+   "minutesSoFar": 40.0
+  },
+  "woocommerce/woocommerce": {
+   "status": "complete",
+   "closedTotal": 8419,
+   "closedRead": 8419,
+   "milestones": 231,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 422,
+   "minutesSoFar": 56.1
+  },
+  "jellyfin/jellyfin": {
+   "status": "complete",
+   "closedTotal": 2579,
+   "closedRead": 2579,
+   "milestones": 6,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 455,
+   "minutesSoFar": 60.7
+  },
+  "pandas-dev/pandas": {
+   "status": "complete",
+   "closedTotal": 3798,
+   "closedRead": 3798,
+   "milestones": 123,
+   "eligibleMilestones": 3,
+   "requestsSoFar": 508,
+   "minutesSoFar": 68.0
+  },
+  "matplotlib/matplotlib": {
+   "status": "complete",
+   "closedTotal": 1080,
+   "closedRead": 1080,
+   "milestones": 107,
+   "eligibleMilestones": 1,
+   "requestsSoFar": 523,
+   "minutesSoFar": 69.8
+  },
+  "scikit-learn/scikit-learn": {
+   "status": "complete",
+   "closedTotal": 1162,
+   "closedRead": 1162,
+   "milestones": 68,
+   "eligibleMilestones": 4,
+   "requestsSoFar": 547,
+   "minutesSoFar": 72.7
+  },
+  "numpy/numpy": {
+   "status": "complete",
+   "closedTotal": 1369,
+   "closedRead": 1369,
+   "milestones": 131,
+   "eligibleMilestones": 1,
+   "requestsSoFar": 566,
+   "minutesSoFar": 75.4
+  },
+  "scipy/scipy": {
+   "status": "complete",
+   "closedTotal": 1422,
+   "closedRead": 1422,
+   "milestones": 98,
+   "eligibleMilestones": 2,
+   "requestsSoFar": 588,
+   "minutesSoFar": 78.4
+  },
+  "mastodon/mastodon": {
+   "status": "complete",
+   "closedTotal": 1283,
+   "closedRead": 1283,
+   "milestones": 3,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 604,
+   "minutesSoFar": 80.4
+  },
+  "keycloak/keycloak": {
+   "status": "complete",
+   "closedTotal": 7832,
+   "closedRead": 7832,
+   "milestones": 59,
+   "eligibleMilestones": 11,
+   "requestsSoFar": 721,
+   "minutesSoFar": 98.3
+  },
+  "prometheus/prometheus": {
+   "status": "complete",
+   "closedTotal": 881,
+   "closedRead": 881,
+   "milestones": 12,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 731,
+   "minutesSoFar": 99.7
+  },
+  "OpenRefine/OpenRefine": {
+   "status": "complete",
+   "closedTotal": 209,
+   "closedRead": 209,
+   "milestones": 23,
+   "eligibleMilestones": 2,
+   "requestsSoFar": 737,
+   "minutesSoFar": 100.3
+  },
+  "qgis/QGIS": {
+   "status": "complete",
+   "closedTotal": 2340,
+   "closedRead": 2340,
+   "milestones": 259,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 769,
+   "minutesSoFar": 105.5
+  },
+  "zulip/zulip": {
+   "status": "complete",
+   "closedTotal": 1753,
+   "closedRead": 1753,
+   "milestones": 3,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 791,
+   "minutesSoFar": 108.6
+  },
+  "element-hq/element-web": {
+   "status": "complete",
+   "closedTotal": 2295,
+   "closedRead": 2295,
+   "milestones": 42,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 820,
+   "minutesSoFar": 112.6
+  },
+  "spyder-ide/spyder": {
+   "status": "complete",
+   "closedTotal": 2128,
+   "closedRead": 2128,
+   "milestones": 167,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 847,
+   "minutesSoFar": 116.1
+  },
+  "jupyterlab/jupyterlab": {
+   "status": "complete",
+   "closedTotal": 1006,
+   "closedRead": 1006,
+   "milestones": 85,
+   "eligibleMilestones": 3,
+   "requestsSoFar": 863,
+   "minutesSoFar": 118.1
+  },
+  "sympy/sympy": {
+   "status": "complete",
+   "closedTotal": 820,
+   "closedRead": 820,
+   "milestones": 65,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 874,
+   "minutesSoFar": 119.4
+  },
+  "pallets/flask": {
+   "status": "complete",
+   "closedTotal": 130,
+   "closedRead": 130,
+   "milestones": 38,
+   "eligibleMilestones": 0,
+   "requestsSoFar": 877,
+   "minutesSoFar": 119.7
+  },
+  "pallets/click": {
+   "status": "complete",
+   "closedTotal": 266,
+   "closedRead": 266,
+   "milestones": 65,
+   "eligibleMilestones": 12,
+   "requestsSoFar": 894,
+   "minutesSoFar": 121.7
+  }
+ },
+ "log": [],
+ "requests": 894,
+ "cacheHits": 21,
+ "minutes": 121.7,
+ "complete": false
+}

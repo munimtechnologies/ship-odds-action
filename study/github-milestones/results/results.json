@@ -1,0 +1,3426 @@
+{
+ "today": "2026-12-01",
+ "window": [
+  "2024-12-01",
+  "2026-11-30"
+ ],
+ "fetchComplete": false,
+ "model": {
+  "windowDays": 90,
+  "stepDays": 7,
+  "runs": 2000,
+  "seed": 7,
+  "minPits": 12,
+  "levels": [
+   0.5,
+   0.7,
+   0.85,
+   0.95
+  ],
+  "horizons": [
+   14,
+   28
+  ]
+ },
+ "repos": {
+  "gitea/gitea": {
+   "status": "failed",
+   "included": false
+  },
+  "nextcloud/server": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1573,
+   "closedRead": 2372,
+   "milestones": [
+    {
+     "number": 224,
+     "title": "Nextcloud 28",
+     "due": "2023-12-12",
+     "issues": 126,
+     "doneByDue": 120,
+     "shareByDue": 0.9523809523809523,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 252,
+     "title": "Nextcloud 28.0.1",
+     "due": "2023-12-21",
+     "issues": 11,
+     "doneByDue": 10,
+     "shareByDue": 0.9090909090909091,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 253,
+     "title": "Nextcloud 28.0.2",
+     "due": "2024-02-01",
+     "issues": 10,
+     "doneByDue": 10,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 256,
+     "title": "Nextcloud 28.0.3",
+     "due": "2024-02-29",
+     "issues": 9,
+     "doneByDue": 8,
+     "shareByDue": 0.8888888888888888,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 234,
+     "title": "Nextcloud 29",
+     "due": "2024-04-24",
+     "issues": 67,
+     "doneByDue": 66,
+     "shareByDue": 0.9850746268656716,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 260,
+     "title": "Nextcloud 30",
+     "due": "2024-09-14",
+     "issues": 55,
+     "doneByDue": 52,
+     "shareByDue": 0.9454545454545454,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 280,
+     "title": "Nextcloud 31",
+     "due": "2025-02-25",
+     "issues": 64,
+     "doneByDue": 63,
+     "shareByDue": 0.984375,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 321,
+     "title": "Nextcloud 33",
+     "due": "2026-02-18",
+     "issues": 80,
+     "doneByDue": 79,
+     "shareByDue": 0.9875,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 333,
+     "title": "Nextcloud 34",
+     "due": "2026-06-09",
+     "issues": 16,
+     "doneByDue": 16,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 356,
+     "title": "Nextcloud 34.0.4",
+     "due": "2026-09-10",
+     "issues": 8,
+     "doneByDue": 8,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 44,
+       "hitRate": 0.4888888888888889,
+       "stated": 0.5299999999999999,
+       "wilson": [
+        0.3882031497910542,
+        0.5904843406183163
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5194805194805194,
+       "correctedHitRate": 0.6103896103896104,
+       "rawStatedPaired": 0.5312337662337661,
+       "correctedStatedPaired": 0.440727274950526
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 57,
+       "hitRate": 0.6333333333333333,
+       "stated": 0.724483333333334,
+       "wilson": [
+        0.530221128924694,
+        0.7255289861628577
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6493506493506493,
+       "correctedHitRate": 0.7402597402597403,
+       "rawStatedPaired": 0.7253441558441562,
+       "correctedStatedPaired": 0.5859800144414946
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 73,
+       "hitRate": 0.8111111111111111,
+       "stated": 0.8688444444444445,
+       "wilson": [
+        0.7181618666315032,
+        0.8785884019061175
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8051948051948052,
+       "correctedHitRate": 0.8441558441558441,
+       "rawStatedPaired": 0.870246753246753,
+       "correctedStatedPaired": 0.812452632178114
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 82,
+       "hitRate": 0.9111111111111111,
+       "stated": 0.958661111111111,
+       "wilson": [
+        0.8342928001780631,
+        0.9542700546752215
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8961038961038961,
+       "correctedHitRate": 0.935064935064935,
+       "rawStatedPaired": 0.9591493506493507,
+       "correctedStatedPaired": 0.905752120618498
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.1834503116883117,
+      "corrected": 0.18737592274850012
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 45,
+       "hitRate": 0.5113636363636364,
+       "stated": 0.5203238636363635,
+       "wilson": [
+        0.40865348719267547,
+        0.61312313690795
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5616438356164384,
+       "correctedHitRate": 0.7534246575342466,
+       "rawStatedPaired": 0.521349315068493,
+       "correctedStatedPaired": 0.39273650359138024
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 59,
+       "hitRate": 0.6704545454545454,
+       "stated": 0.7181022727272727,
+       "wilson": [
+        0.5669262781891273,
+        0.759723083320254
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7534246575342466,
+       "correctedHitRate": 0.8493150684931506,
+       "rawStatedPaired": 0.7198013698630136,
+       "correctedStatedPaired": 0.5346540201878032
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 65,
+       "hitRate": 0.7386363636363636,
+       "stated": 0.8625284090909088,
+       "wilson": [
+        0.6382402375069727,
+        0.8190688686061613
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7945205479452054,
+       "correctedHitRate": 0.9041095890410958,
+       "rawStatedPaired": 0.8633835616438352,
+       "correctedStatedPaired": 0.6711038319683067
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 74,
+       "hitRate": 0.8409090909090909,
+       "stated": 0.9554545454545454,
+       "wilson": [
+        0.7504968606350919,
+        0.9028018623836709
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.863013698630137,
+       "correctedHitRate": 0.9726027397260274,
+       "rawStatedPaired": 0.9558424657534248,
+       "correctedStatedPaired": 0.7974946706426915
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.18284130736301385,
+      "corrected": 0.20579205663012312
+     }
+    }
+   }
+  },
+  "WordPress/gutenberg": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 5851,
+   "closedRead": 7505,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 45,
+       "hitRate": 0.5,
+       "stated": 0.511505555555556,
+       "wilson": [
+        0.39883544540986604,
+        0.601164554590134
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5064935064935064,
+       "correctedHitRate": 0.5324675324675324,
+       "rawStatedPaired": 0.5105194805194809,
+       "correctedStatedPaired": 0.4891807469556351
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 58,
+       "hitRate": 0.6444444444444445,
+       "stated": 0.7110055555555559,
+       "wilson": [
+        0.54149980634835,
+        0.7355628183298311
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6103896103896104,
+       "correctedHitRate": 0.6103896103896104,
+       "rawStatedPaired": 0.7113506493506497,
+       "correctedStatedPaired": 0.6940215321966532
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 68,
+       "hitRate": 0.7555555555555555,
+       "stated": 0.8571666666666663,
+       "wilson": [
+        0.6575143545381369,
+        0.8326733660463373
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7272727272727273,
+       "correctedHitRate": 0.7922077922077922,
+       "rawStatedPaired": 0.8565454545454545,
+       "correctedStatedPaired": 0.8061422095588275
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 77,
+       "hitRate": 0.8555555555555555,
+       "stated": 0.953666666666667,
+       "wilson": [
+        0.7683993769120605,
+        0.9136009299880774
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8441558441558441,
+       "correctedHitRate": 0.948051948051948,
+       "rawStatedPaired": 0.9534870129870139,
+       "correctedStatedPaired": 0.8986425489663326
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.21344211444805222,
+      "corrected": 0.21674117418074706
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 41,
+       "hitRate": 0.4659090909090909,
+       "stated": 0.5087386363636364,
+       "wilson": [
+        0.3653029337228942,
+        0.5693671939752295
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4931506849315068,
+       "correctedHitRate": 0.5205479452054794,
+       "rawStatedPaired": 0.5089589041095892,
+       "correctedStatedPaired": 0.4511882352560708
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 49,
+       "hitRate": 0.5568181818181818,
+       "stated": 0.7075795454545458,
+       "wilson": [
+        0.4528160324206779,
+        0.6560670880824492
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5753424657534246,
+       "correctedHitRate": 0.684931506849315,
+       "rawStatedPaired": 0.7064315068493154,
+       "correctedStatedPaired": 0.6034007186850697
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 61,
+       "hitRate": 0.6931818181818182,
+       "stated": 0.8554943181818179,
+       "wilson": [
+        0.5904365208409637,
+        0.7797660888696687
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6986301369863014,
+       "correctedHitRate": 0.7808219178082192,
+       "rawStatedPaired": 0.8550958904109583,
+       "correctedStatedPaired": 0.7535124313742017
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 71,
+       "hitRate": 0.8068181818181818,
+       "stated": 0.9523465909090914,
+       "wilson": [
+        0.7122274050169833,
+        0.875741445699903
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7945205479452054,
+       "correctedHitRate": 0.9041095890410958,
+       "rawStatedPaired": 0.9522602739726032,
+       "correctedStatedPaired": 0.8795916386853595
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.23277976113013696,
+      "corrected": 0.23369083878301347
+     }
+    }
+   }
+  },
+  "woocommerce/woocommerce": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 5535,
+   "closedRead": 8419,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 32,
+       "hitRate": 0.35555555555555557,
+       "stated": 0.5117444444444443,
+       "wilson": [
+        0.2644371816701689,
+        0.4585001936516499
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.36363636363636365,
+       "correctedHitRate": 0.4805194805194805,
+       "rawStatedPaired": 0.5126038961038959,
+       "correctedStatedPaired": 0.3340237094857665
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 52,
+       "hitRate": 0.5777777777777777,
+       "stated": 0.7089444444444446,
+       "wilson": [
+        0.4746099802268749,
+        0.6745775869075303
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5714285714285714,
+       "correctedHitRate": 0.6233766233766234,
+       "rawStatedPaired": 0.7092402597402598,
+       "correctedStatedPaired": 0.5873156837872252
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 59,
+       "hitRate": 0.6555555555555556,
+       "stated": 0.8568722222222221,
+       "wilson": [
+        0.55283279348344,
+        0.7455423407853703
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6233766233766234,
+       "correctedHitRate": 0.8051948051948052,
+       "rawStatedPaired": 0.8574285714285713,
+       "correctedStatedPaired": 0.6971401063582731
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 75,
+       "hitRate": 0.8333333333333334,
+       "stated": 0.9531388888888889,
+       "wilson": [
+        0.7430592627681392,
+        0.8963160249507403
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8051948051948052,
+       "correctedHitRate": 0.9090909090909091,
+       "rawStatedPaired": 0.9534155844155847,
+       "correctedStatedPaired": 0.8472936669912106
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.24469951785714286,
+      "corrected": 0.23074349929745938
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 29,
+       "hitRate": 0.32954545454545453,
+       "stated": 0.5081704545454545,
+       "wilson": [
+        0.240276916679746,
+        0.4330737218108727
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.3424657534246575,
+       "correctedHitRate": 0.4794520547945205,
+       "rawStatedPaired": 0.5090890410958905,
+       "correctedStatedPaired": 0.30023690959874133
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 40,
+       "hitRate": 0.45454545454545453,
+       "stated": 0.7068977272727274,
+       "wilson": [
+        0.3545923104525652,
+        0.5583011931449331
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4520547945205479,
+       "correctedHitRate": 0.6438356164383562,
+       "rawStatedPaired": 0.707719178082192,
+       "correctedStatedPaired": 0.46121978766462784
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 51,
+       "hitRate": 0.5795454545454546,
+       "stated": 0.8547727272727272,
+       "wilson": [
+        0.4752056286962684,
+        0.6772307400081098
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5342465753424658,
+       "correctedHitRate": 0.8082191780821918,
+       "rawStatedPaired": 0.8550890410958901,
+       "correctedStatedPaired": 0.6263583760824853
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 65,
+       "hitRate": 0.7386363636363636,
+       "stated": 0.9523068181818178,
+       "wilson": [
+        0.6382402375069727,
+        0.8190688686061613
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.684931506849315,
+       "correctedHitRate": 0.8767123287671232,
+       "rawStatedPaired": 0.9525890410958904,
+       "correctedStatedPaired": 0.7778925311175303
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.3001087457191783,
+      "corrected": 0.2674305964978109
+     }
+    }
+   }
+  },
+  "jellyfin/jellyfin": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1206,
+   "closedRead": 2579,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 37,
+       "hitRate": 0.4111111111111111,
+       "stated": 0.526438888888889,
+       "wilson": [
+        0.3151304105521081,
+        0.5143695127228572
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.38961038961038963,
+       "correctedHitRate": 0.45454545454545453,
+       "rawStatedPaired": 0.5268896103896105,
+       "correctedStatedPaired": 0.4525416049017237
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 51,
+       "hitRate": 0.5666666666666667,
+       "stated": 0.727427777777778,
+       "wilson": [
+        0.4636391101764269,
+        0.664235947367349
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5194805194805194,
+       "correctedHitRate": 0.5714285714285714,
+       "rawStatedPaired": 0.7256038961038963,
+       "correctedStatedPaired": 0.6198545229972671
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 60,
+       "hitRate": 0.6666666666666666,
+       "stated": 0.8712055555555551,
+       "wilson": [
+        0.5642212433918371,
+        0.7554664004676025
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6233766233766234,
+       "correctedHitRate": 0.7012987012987013,
+       "rawStatedPaired": 0.8703116883116883,
+       "correctedStatedPaired": 0.773739251142354
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 72,
+       "hitRate": 0.8,
+       "stated": 0.9603388888888886,
+       "wilson": [
+        0.7058607285729566,
+        0.8695770303740351
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7792207792207793,
+       "correctedHitRate": 0.8961038961038961,
+       "rawStatedPaired": 0.9595389610389613,
+       "correctedStatedPaired": 0.8966450367718409
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.2597054245129871,
+      "corrected": 0.24306145597218895
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 44,
+       "hitRate": 0.5,
+       "stated": 0.5187613636363636,
+       "wilson": [
+        0.3977398665504473,
+        0.6022601334495528
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4383561643835616,
+       "correctedHitRate": 0.4383561643835616,
+       "rawStatedPaired": 0.517054794520548,
+       "correctedStatedPaired": 0.5544365487570555
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 47,
+       "hitRate": 0.5340909090909091,
+       "stated": 0.719784090909091,
+       "wilson": [
+        0.43063280602477044,
+        0.6346970662771058
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4794520547945205,
+       "correctedHitRate": 0.6027397260273972,
+       "rawStatedPaired": 0.7190616438356167,
+       "correctedStatedPaired": 0.5996538857195384
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 55,
+       "hitRate": 0.625,
+       "stated": 0.863795454545455,
+       "wilson": [
+        0.5206205279693488,
+        0.7189223371375308
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5616438356164384,
+       "correctedHitRate": 0.6575342465753424,
+       "rawStatedPaired": 0.864109589041096,
+       "correctedStatedPaired": 0.695682635793732
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 66,
+       "hitRate": 0.75,
+       "stated": 0.9551931818181818,
+       "wilson": [
+        0.6503677405484405,
+        0.828717989665319
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6986301369863014,
+       "correctedHitRate": 0.7945205479452054,
+       "rawStatedPaired": 0.9552123287671231,
+       "correctedStatedPaired": 0.8170038505148028
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.2920987876712329,
+      "corrected": 0.28648571760216607
+     }
+    }
+   }
+  },
+  "pandas-dev/pandas": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 3457,
+   "closedRead": 3798,
+   "milestones": [
+    {
+     "number": 109,
+     "title": "2.2",
+     "due": "2024-01-17",
+     "issues": 45,
+     "doneByDue": 43,
+     "shareByDue": 0.9555555555555556,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 128,
+     "title": "3.0.4",
+     "due": "2026-06-28",
+     "issues": 10,
+     "doneByDue": 7,
+     "shareByDue": 0.7,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 124,
+     "title": "3.1",
+     "due": "2026-10-22",
+     "issues": 36,
+     "doneByDue": 36,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 55,
+       "hitRate": 0.6111111111111112,
+       "stated": 0.5152388888888888,
+       "wilson": [
+        0.5078226845453937,
+        0.7053024113608994
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5714285714285714,
+       "correctedHitRate": 0.5714285714285714,
+       "rawStatedPaired": 0.5128246753246752,
+       "correctedStatedPaired": 0.6478279716838867
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 67,
+       "hitRate": 0.7444444444444445,
+       "stated": 0.715238888888889,
+       "wilson": [
+        0.645621572349918,
+        0.823253638643927
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7142857142857143,
+       "correctedHitRate": 0.7142857142857143,
+       "rawStatedPaired": 0.7133766233766233,
+       "correctedStatedPaired": 0.7587135783965818
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 72,
+       "hitRate": 0.8,
+       "stated": 0.8602055555555554,
+       "wilson": [
+        0.7058607285729566,
+        0.8695770303740351
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7662337662337663,
+       "correctedHitRate": 0.7922077922077922,
+       "rawStatedPaired": 0.8577922077922076,
+       "correctedStatedPaired": 0.8342009653364338
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 79,
+       "hitRate": 0.8777777777777778,
+       "stated": 0.9549944444444448,
+       "wilson": [
+        0.7942607696004786,
+        0.930364556480918
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8571428571428571,
+       "correctedHitRate": 0.8831168831168831,
+       "rawStatedPaired": 0.9542467532467533,
+       "correctedStatedPaired": 0.9050235856056759
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.19275240178571437,
+      "corrected": 0.20026914518158526
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 61,
+       "hitRate": 0.6931818181818182,
+       "stated": 0.5109090909090912,
+       "wilson": [
+        0.5904365208409637,
+        0.7797660888696687
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6712328767123288,
+       "correctedHitRate": 0.6712328767123288,
+       "rawStatedPaired": 0.5088972602739725,
+       "correctedStatedPaired": 0.6779637573518454
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 66,
+       "hitRate": 0.75,
+       "stated": 0.7106420454545458,
+       "wilson": [
+        0.6503677405484405,
+        0.828717989665319
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7397260273972602,
+       "correctedHitRate": 0.7397260273972602,
+       "rawStatedPaired": 0.7090616438356167,
+       "correctedStatedPaired": 0.7503659871718356
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 72,
+       "hitRate": 0.8181818181818182,
+       "stated": 0.8568636363636358,
+       "wilson": [
+        0.7248754936722209,
+        0.884869981145291
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.821917808219178,
+       "correctedHitRate": 0.8493150684931506,
+       "rawStatedPaired": 0.8559520547945205,
+       "correctedStatedPaired": 0.8120287607493452
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 77,
+       "hitRate": 0.875,
+       "stated": 0.9534772727272731,
+       "wilson": [
+        0.7898806043001849,
+        0.9287479910204541
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.863013698630137,
+       "correctedHitRate": 0.8767123287671232,
+       "rawStatedPaired": 0.9529452054794524,
+       "correctedStatedPaired": 0.8955032800560296
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.17811518407534246,
+      "corrected": 0.18268672313428547
+     }
+    }
+   }
+  },
+  "matplotlib/matplotlib": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 706,
+   "closedRead": 1080,
+   "milestones": [
+    {
+     "number": 103,
+     "title": "v3.10.6",
+     "due": "2025-08-29",
+     "issues": 5,
+     "doneByDue": 5,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 46,
+       "hitRate": 0.5111111111111111,
+       "stated": 0.5428277777777779,
+       "wilson": [
+        0.40951565938168355,
+        0.6117968502089457
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5064935064935064,
+       "correctedHitRate": 0.5324675324675324,
+       "rawStatedPaired": 0.5428376623376622,
+       "correctedStatedPaired": 0.5482809586972904
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 63,
+       "hitRate": 0.7,
+       "stated": 0.7396666666666669,
+       "wilson": [
+        0.598732953143893,
+        0.7848922194874346
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6883116883116883,
+       "correctedHitRate": 0.7012987012987013,
+       "rawStatedPaired": 0.7397337662337666,
+       "correctedStatedPaired": 0.7391356292956539
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 68,
+       "hitRate": 0.7555555555555555,
+       "stated": 0.8780944444444444,
+       "wilson": [
+        0.6575143545381369,
+        0.8326733660463373
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7402597402597403,
+       "correctedHitRate": 0.8311688311688312,
+       "rawStatedPaired": 0.8786948051948053,
+       "correctedStatedPaired": 0.7971153766920783
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 82,
+       "hitRate": 0.9111111111111111,
+       "stated": 0.9632611111111112,
+       "wilson": [
+        0.8342928001780631,
+        0.9542700546752215
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8961038961038961,
+       "correctedHitRate": 0.935064935064935,
+       "rawStatedPaired": 0.9638181818181821,
+       "correctedStatedPaired": 0.920409029419382
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.19304826055194801,
+      "corrected": 0.19388498703276896
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 39,
+       "hitRate": 0.4431818181818182,
+       "stated": 0.5302159090909092,
+       "wilson": [
+        0.3439329119175508,
+        0.5471839675793222
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4794520547945205,
+       "correctedHitRate": 0.5068493150684932,
+       "rawStatedPaired": 0.528335616438356,
+       "correctedStatedPaired": 0.4897167726436099
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 60,
+       "hitRate": 0.6818181818181818,
+       "stated": 0.7278977272727272,
+       "wilson": [
+        0.5786503842476456,
+        0.7697756013623611
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.684931506849315,
+       "correctedHitRate": 0.684931506849315,
+       "rawStatedPaired": 0.7269178082191781,
+       "correctedStatedPaired": 0.7158885244977378
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 67,
+       "hitRate": 0.7613636363636364,
+       "stated": 0.8697500000000001,
+       "wilson": [
+        0.6625715944992514,
+        0.8382907598151335
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7671232876712328,
+       "correctedHitRate": 0.8082191780821918,
+       "rawStatedPaired": 0.8692054794520545,
+       "correctedStatedPaired": 0.8289577882211189
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 79,
+       "hitRate": 0.8977272727272727,
+       "stated": 0.9585454545454545,
+       "wilson": [
+        0.8169257242733358,
+        0.9452561192485541
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.8767123287671232,
+       "correctedHitRate": 0.9178082191780822,
+       "rawStatedPaired": 0.9582260273972604,
+       "correctedStatedPaired": 0.9463105927694461
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.19108582363013715,
+      "corrected": 0.1949778724773753
+     }
+    }
+   }
+  },
+  "scikit-learn/scikit-learn": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1000,
+   "closedRead": 1162,
+   "milestones": [
+    {
+     "number": 58,
+     "title": "1.4.1",
+     "due": "2024-03-01",
+     "issues": 8,
+     "doneByDue": 8,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 57,
+     "title": "1.6",
+     "due": "2024-11-15",
+     "issues": 8,
+     "doneByDue": 6,
+     "shareByDue": 0.75,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 66,
+     "title": "1.8",
+     "due": "2025-11-15",
+     "issues": 5,
+     "doneByDue": 1,
+     "shareByDue": 0.2,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 69,
+     "title": "1.9",
+     "due": "2026-05-18",
+     "issues": 6,
+     "doneByDue": 5,
+     "shareByDue": 0.8333333333333334,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 51,
+       "hitRate": 0.5666666666666667,
+       "stated": 0.5357500000000002,
+       "wilson": [
+        0.4636391101764269,
+        0.664235947367349
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5324675324675324,
+       "correctedHitRate": 0.5324675324675324,
+       "rawStatedPaired": 0.533987012987013,
+       "correctedStatedPaired": 0.6238476036899959
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 67,
+       "hitRate": 0.7444444444444445,
+       "stated": 0.7281333333333333,
+       "wilson": [
+        0.645621572349918,
+        0.823253638643927
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7142857142857143,
+       "correctedHitRate": 0.7142857142857143,
+       "rawStatedPaired": 0.726181818181818,
+       "correctedStatedPaired": 0.774893680262118
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 73,
+       "hitRate": 0.8111111111111111,
+       "stated": 0.8707999999999998,
+       "wilson": [
+        0.7181618666315032,
+        0.8785884019061175
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7792207792207793,
+       "correctedHitRate": 0.8051948051948052,
+       "rawStatedPaired": 0.8696623376623375,
+       "correctedStatedPaired": 0.8623985693361661
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 85,
+       "hitRate": 0.9444444444444444,
+       "stated": 0.961255555555556,
+       "wilson": [
+        0.8764610019095158,
+        0.9760393817156567
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.935064935064935,
+       "correctedHitRate": 0.948051948051948,
+       "rawStatedPaired": 0.9609350649350652,
+       "correctedStatedPaired": 0.9594648498279227
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.17205547240259725,
+      "corrected": 0.17841420227390348
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 52,
+       "hitRate": 0.5909090909090909,
+       "stated": 0.5275284090909093,
+       "wilson": [
+        0.4864789444675971,
+        0.6877340483374065
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5205479452054794,
+       "correctedHitRate": 0.5205479452054794,
+       "rawStatedPaired": 0.5258082191780822,
+       "correctedStatedPaired": 0.6595869232176618
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 64,
+       "hitRate": 0.7272727272727273,
+       "stated": 0.7227386363636364,
+       "wilson": [
+        0.6261859859635164,
+        0.8093464960489922
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6712328767123288,
+       "correctedHitRate": 0.6712328767123288,
+       "rawStatedPaired": 0.7218013698630138,
+       "correctedStatedPaired": 0.8123202039560695
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 70,
+       "hitRate": 0.7954545454545454,
+       "stated": 0.863096590909091,
+       "wilson": [
+        0.69967842462109,
+        0.8665138019951709
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7534246575342466,
+       "correctedHitRate": 0.7808219178082192,
+       "rawStatedPaired": 0.8620547945205478,
+       "correctedStatedPaired": 0.89700687340294
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 79,
+       "hitRate": 0.8977272727272727,
+       "stated": 0.957784090909091,
+       "wilson": [
+        0.8169257242733358,
+        0.9452561192485541
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.8767123287671232,
+       "correctedHitRate": 0.9041095890410958,
+       "rawStatedPaired": 0.957527397260274,
+       "correctedStatedPaired": 0.95736851704048
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.19529853938356181,
+      "corrected": 0.21179091736729216
+     }
+    }
+   }
+  },
+  "numpy/numpy": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1086,
+   "closedRead": 1369,
+   "milestones": [
+    {
+     "number": 118,
+     "title": "2.0.0 release",
+     "due": "2024-03-15",
+     "issues": 85,
+     "doneByDue": 55,
+     "shareByDue": 0.6470588235294118,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 45,
+       "hitRate": 0.5,
+       "stated": 0.5330666666666667,
+       "wilson": [
+        0.39883544540986604,
+        0.601164554590134
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5194805194805194,
+       "correctedHitRate": 0.5324675324675324,
+       "rawStatedPaired": 0.5322922077922079,
+       "correctedStatedPaired": 0.5056926947127616
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 62,
+       "hitRate": 0.6888888888888889,
+       "stated": 0.7382722222222223,
+       "wilson": [
+        0.5871698145125097,
+        0.7751428485281886
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6883116883116883,
+       "correctedHitRate": 0.7272727272727273,
+       "rawStatedPaired": 0.738422077922078,
+       "correctedStatedPaired": 0.7294135638856347
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 76,
+       "hitRate": 0.8444444444444444,
+       "stated": 0.8742166666666665,
+       "wilson": [
+        0.755669687335892,
+        0.9050181099736166
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8701298701298701,
+       "correctedHitRate": 0.8831168831168831,
+       "rawStatedPaired": 0.8739935064935067,
+       "correctedStatedPaired": 0.83935067561572
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 83,
+       "hitRate": 0.9222222222222223,
+       "stated": 0.9621388888888893,
+       "wilson": [
+        0.8480596940416417,
+        0.9618156704022723
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.935064935064935,
+       "correctedHitRate": 0.974025974025974,
+       "rawStatedPaired": 0.9621688311688315,
+       "correctedStatedPaired": 0.917415919855295
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.16032934172077934,
+      "corrected": 0.1645856600084919
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 45,
+       "hitRate": 0.5113636363636364,
+       "stated": 0.5239659090909091,
+       "wilson": [
+        0.40865348719267547,
+        0.61312313690795
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5205479452054794,
+       "correctedHitRate": 0.5205479452054794,
+       "rawStatedPaired": 0.5222739726027399,
+       "correctedStatedPaired": 0.527832261441911
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 57,
+       "hitRate": 0.6477272727272727,
+       "stated": 0.7221136363636366,
+       "wilson": [
+        0.543657919937886,
+        0.7394381933702444
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6301369863013698,
+       "correctedHitRate": 0.6438356164383562,
+       "rawStatedPaired": 0.7220547945205481,
+       "correctedStatedPaired": 0.696678940573156
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 69,
+       "hitRate": 0.7840909090909091,
+       "stated": 0.8671306818181822,
+       "wilson": [
+        0.6872227423488249,
+        0.8571928601668108
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7808219178082192,
+       "correctedHitRate": 0.821917808219178,
+       "rawStatedPaired": 0.8670616438356162,
+       "correctedStatedPaired": 0.8140542242899098
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 81,
+       "hitRate": 0.9204545454545454,
+       "stated": 0.9579318181818184,
+       "wilson": [
+        0.8447994519714657,
+        0.9609356397516751
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.9315068493150684,
+       "correctedHitRate": 0.958904109589041,
+       "rawStatedPaired": 0.9577191780821918,
+       "correctedStatedPaired": 0.9248117101784873
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.1827163664383563,
+      "corrected": 0.18869460066094493
+     }
+    }
+   }
+  },
+  "scipy/scipy": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1119,
+   "closedRead": 1422,
+   "milestones": [
+    {
+     "number": 85,
+     "title": "1.15.0",
+     "due": "2025-01-01",
+     "issues": 273,
+     "doneByDue": 269,
+     "shareByDue": 0.9853479853479854,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 1,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 95,
+     "title": "1.16.1",
+     "due": "2025-08-09",
+     "issues": 13,
+     "doneByDue": 10,
+     "shareByDue": 0.7692307692307693,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 2,
+     "milestoneClosedWithin1Day": true
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 53,
+       "hitRate": 0.5888888888888889,
+       "stated": 0.5405388888888891,
+       "wilson": [
+        0.48563048727714275,
+        0.6848695894478919
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6363636363636364,
+       "correctedHitRate": 0.6753246753246753,
+       "rawStatedPaired": 0.5437792207792208,
+       "correctedStatedPaired": 0.5009653344287377
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 64,
+       "hitRate": 0.7111111111111111,
+       "stated": 0.7328166666666667,
+       "wilson": [
+        0.6103576218490169,
+        0.7945800603729402
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7532467532467533,
+       "correctedHitRate": 0.8311688311688312,
+       "rawStatedPaired": 0.734909090909091,
+       "correctedStatedPaired": 0.6398735462588105
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 75,
+       "hitRate": 0.8333333333333334,
+       "stated": 0.8722666666666671,
+       "wilson": [
+        0.7430592627681392,
+        0.8963160249507403
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8701298701298701,
+       "correctedHitRate": 0.9090909090909091,
+       "rawStatedPaired": 0.8727792207792211,
+       "correctedStatedPaired": 0.7922407846823044
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 84,
+       "hitRate": 0.9333333333333333,
+       "stated": 0.9600444444444444,
+       "wilson": [
+        0.8620973805849326,
+        0.9690904934496107
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.948051948051948,
+       "correctedHitRate": 0.961038961038961,
+       "rawStatedPaired": 0.9603831168831168,
+       "correctedStatedPaired": 0.9093369062641198
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.1461119602272728,
+      "corrected": 0.1549779515396906
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 46,
+       "hitRate": 0.5227272727272727,
+       "stated": 0.5279147727272725,
+       "wilson": [
+        0.4196177626380677,
+        0.6239354855631831
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5753424657534246,
+       "correctedHitRate": 0.6164383561643836,
+       "rawStatedPaired": 0.5293287671232877,
+       "correctedStatedPaired": 0.4756731092477456
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 61,
+       "hitRate": 0.6931818181818182,
+       "stated": 0.7227386363636362,
+       "wilson": [
+        0.5904365208409637,
+        0.7797660888696687
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7397260273972602,
+       "correctedHitRate": 0.7945205479452054,
+       "rawStatedPaired": 0.7227876712328766,
+       "correctedStatedPaired": 0.6425731773584957
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 72,
+       "hitRate": 0.8181818181818182,
+       "stated": 0.8638636363636363,
+       "wilson": [
+        0.7248754936722209,
+        0.884869981145291
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.8493150684931506,
+       "correctedHitRate": 0.9041095890410958,
+       "rawStatedPaired": 0.8642054794520548,
+       "correctedStatedPaired": 0.8055274386978561
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 79,
+       "hitRate": 0.8977272727272727,
+       "stated": 0.9576420454545457,
+       "wilson": [
+        0.8169257242733358,
+        0.9452561192485541
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.9315068493150684,
+       "correctedHitRate": 0.9726027397260274,
+       "rawStatedPaired": 0.95786301369863,
+       "correctedStatedPaired": 0.884944256448932
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.1574000761986304,
+      "corrected": 0.1716962944539884
+     }
+    }
+   }
+  },
+  "mastodon/mastodon": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1033,
+   "closedRead": 1283,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 46,
+       "hitRate": 0.5111111111111111,
+       "stated": 0.5355666666666669,
+       "wilson": [
+        0.40951565938168355,
+        0.6117968502089457
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.4935064935064935,
+       "correctedHitRate": 0.5064935064935064,
+       "rawStatedPaired": 0.5347857142857143,
+       "correctedStatedPaired": 0.5557965105723377
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 51,
+       "hitRate": 0.5666666666666667,
+       "stated": 0.7310055555555555,
+       "wilson": [
+        0.4636391101764269,
+        0.664235947367349
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5454545454545454,
+       "correctedHitRate": 0.6883116883116883,
+       "rawStatedPaired": 0.7301558441558442,
+       "correctedStatedPaired": 0.627135614481758
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 71,
+       "hitRate": 0.7888888888888889,
+       "stated": 0.8719277777777776,
+       "wilson": [
+        0.6936500878323096,
+        0.8604751615240526
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7662337662337663,
+       "correctedHitRate": 0.8181818181818182,
+       "rawStatedPaired": 0.8705974025974023,
+       "correctedStatedPaired": 0.8368094076983854
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 79,
+       "hitRate": 0.8777777777777778,
+       "stated": 0.9623166666666666,
+       "wilson": [
+        0.7942607696004786,
+        0.930364556480918
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8571428571428571,
+       "correctedHitRate": 0.9090909090909091,
+       "rawStatedPaired": 0.9619545454545457,
+       "correctedStatedPaired": 0.9206033579951041
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.21281070941558436,
+      "corrected": 0.21170927466734055
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 43,
+       "hitRate": 0.48863636363636365,
+       "stated": 0.5246534090909093,
+       "wilson": [
+        0.38687686309205005,
+        0.5913465128073245
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4520547945205479,
+       "correctedHitRate": 0.4657534246575342,
+       "rawStatedPaired": 0.523205479452055,
+       "correctedStatedPaired": 0.508944138770066
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 52,
+       "hitRate": 0.5909090909090909,
+       "stated": 0.7199374999999999,
+       "wilson": [
+        0.4864789444675971,
+        0.6877340483374065
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.547945205479452,
+       "correctedHitRate": 0.5753424657534246,
+       "rawStatedPaired": 0.7193767123287669,
+       "correctedStatedPaired": 0.6592447316456173
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 58,
+       "hitRate": 0.6590909090909091,
+       "stated": 0.8658352272727273,
+       "wilson": [
+        0.5552626020736617,
+        0.7496101353350941
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6027397260273972,
+       "correctedHitRate": 0.7397260273972602,
+       "rawStatedPaired": 0.8645821917808219,
+       "correctedStatedPaired": 0.7541996793350658
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 65,
+       "hitRate": 0.7386363636363636,
+       "stated": 0.9569375000000003,
+       "wilson": [
+        0.6382402375069727,
+        0.8190688686061613
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6986301369863014,
+       "correctedHitRate": 0.863013698630137,
+       "rawStatedPaired": 0.9570068493150687,
+       "correctedStatedPaired": 0.8332157007670875
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.2779554820205481,
+      "corrected": 0.27416325150180837
+     }
+    }
+   }
+  },
+  "keycloak/keycloak": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 6038,
+   "closedRead": 7832,
+   "milestones": [
+    {
+     "number": 35,
+     "title": "24.0.0",
+     "due": "2024-03-04",
+     "issues": 206,
+     "doneByDue": 205,
+     "shareByDue": 0.9951456310679612,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 47,
+     "title": "25.0.0",
+     "due": "2024-05-31",
+     "issues": 161,
+     "doneByDue": 140,
+     "shareByDue": 0.8695652173913043,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 54,
+     "title": "26.0.0",
+     "due": "2024-09-30",
+     "issues": 215,
+     "doneByDue": 194,
+     "shareByDue": 0.9023255813953488,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 55,
+     "title": "26.1.0",
+     "due": "2025-01-02",
+     "issues": 78,
+     "doneByDue": 65,
+     "shareByDue": 0.8333333333333334,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 56,
+     "title": "26.2.0",
+     "due": "2025-03-31",
+     "issues": 80,
+     "doneByDue": 57,
+     "shareByDue": 0.7125,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 60,
+     "title": "26.3.0",
+     "due": "2025-06-30",
+     "issues": 42,
+     "doneByDue": 42,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 61,
+     "title": "26.4.0",
+     "due": "2025-09-30",
+     "issues": 71,
+     "doneByDue": 69,
+     "shareByDue": 0.971830985915493,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 62,
+     "title": "26.5.0",
+     "due": "2026-01-06",
+     "issues": 143,
+     "doneByDue": 143,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 59,
+     "title": "26.6.0",
+     "due": "2026-04-07",
+     "issues": 270,
+     "doneByDue": 270,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 63,
+     "title": "26.7.0",
+     "due": "2026-07-08",
+     "issues": 195,
+     "doneByDue": 195,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 64,
+     "title": "26.8",
+     "due": "2026-09-30",
+     "issues": 170,
+     "doneByDue": 170,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 45,
+       "hitRate": 0.5,
+       "stated": 0.5089388888888889,
+       "wilson": [
+        0.39883544540986604,
+        0.601164554590134
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.4935064935064935,
+       "correctedHitRate": 0.5064935064935064,
+       "rawStatedPaired": 0.5092987012987016,
+       "correctedStatedPaired": 0.4935760852575826
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 60,
+       "hitRate": 0.6666666666666666,
+       "stated": 0.7068222222222226,
+       "wilson": [
+        0.5642212433918371,
+        0.7554664004676025
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6623376623376623,
+       "correctedHitRate": 0.7012987012987013,
+       "rawStatedPaired": 0.7065909090909095,
+       "correctedStatedPaired": 0.6698756305672258
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 74,
+       "hitRate": 0.8222222222222222,
+       "stated": 0.8553055555555553,
+       "wilson": [
+        0.7305591926397842,
+        0.8875035854884658
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8441558441558441,
+       "correctedHitRate": 0.8831168831168831,
+       "rawStatedPaired": 0.8551558441558439,
+       "correctedStatedPaired": 0.7958196070526691
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 84,
+       "hitRate": 0.9333333333333333,
+       "stated": 0.952355555555556,
+       "wilson": [
+        0.8620973805849326,
+        0.9690904934496107
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.935064935064935,
+       "correctedHitRate": 0.948051948051948,
+       "rawStatedPaired": 0.9523051948051954,
+       "correctedStatedPaired": 0.9348947992372195
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.16691033603896108,
+      "corrected": 0.17296836830228232
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 42,
+       "hitRate": 0.4772727272727273,
+       "stated": 0.5063409090909092,
+       "wilson": [
+        0.37606451443681693,
+        0.5803822373619323
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5068493150684932,
+       "correctedHitRate": 0.547945205479452,
+       "rawStatedPaired": 0.5063493150684931,
+       "correctedStatedPaired": 0.4593724122229978
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 55,
+       "hitRate": 0.625,
+       "stated": 0.7048409090909097,
+       "wilson": [
+        0.5206205279693488,
+        0.7189223371375308
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.684931506849315,
+       "correctedHitRate": 0.7945205479452054,
+       "rawStatedPaired": 0.7047671232876715,
+       "correctedStatedPaired": 0.5836568636134727
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 65,
+       "hitRate": 0.7386363636363636,
+       "stated": 0.8534261363636362,
+       "wilson": [
+        0.6382402375069727,
+        0.8190688686061613
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7808219178082192,
+       "correctedHitRate": 0.863013698630137,
+       "rawStatedPaired": 0.8534178082191779,
+       "correctedStatedPaired": 0.7138372593447841
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 79,
+       "hitRate": 0.8977272727272727,
+       "stated": 0.9515170454545459,
+       "wilson": [
+        0.8169257242733358,
+        0.9452561192485541
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.9041095890410958,
+       "correctedHitRate": 0.9315068493150684,
+       "rawStatedPaired": 0.951486301369863,
+       "correctedStatedPaired": 0.8800704456714
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.18280568407534264,
+      "corrected": 0.19909290408571811
+     }
+    }
+   }
+  },
+  "prometheus/prometheus": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 795,
+   "closedRead": 881,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 52,
+       "hitRate": 0.5777777777777777,
+       "stated": 0.5388333333333334,
+       "wilson": [
+        0.4746099802268749,
+        0.6745775869075303
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5844155844155844,
+       "correctedHitRate": 0.5844155844155844,
+       "rawStatedPaired": 0.5403506493506495,
+       "correctedStatedPaired": 0.5745029369461274
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 68,
+       "hitRate": 0.7555555555555555,
+       "stated": 0.7296944444444444,
+       "wilson": [
+        0.6575143545381369,
+        0.8326733660463373
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7662337662337663,
+       "correctedHitRate": 0.7662337662337663,
+       "rawStatedPaired": 0.7303896103896104,
+       "correctedStatedPaired": 0.7658398227035346
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 81,
+       "hitRate": 0.9,
+       "stated": 0.8775055555555559,
+       "wilson": [
+        0.8207564910060137,
+        0.9464938542566417
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8831168831168831,
+       "correctedHitRate": 0.8831168831168831,
+       "rawStatedPaired": 0.8787402597402597,
+       "correctedStatedPaired": 0.9243392525396277
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 85,
+       "hitRate": 0.9444444444444444,
+       "stated": 0.9632333333333332,
+       "wilson": [
+        0.8764610019095158,
+        0.9760393817156567
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.935064935064935,
+       "correctedHitRate": 0.948051948051948,
+       "rawStatedPaired": 0.9636428571428568,
+       "correctedStatedPaired": 0.9691601453818058
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.14730258685064934,
+      "corrected": 0.15047477934742134
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 50,
+       "hitRate": 0.5681818181818182,
+       "stated": 0.5275511363636362,
+       "wilson": [
+        0.46398482983322936,
+        0.6666749147705233
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6164383561643836,
+       "correctedHitRate": 0.6301369863013698,
+       "rawStatedPaired": 0.5285205479452054,
+       "correctedStatedPaired": 0.5095227179307682
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 62,
+       "hitRate": 0.7045454545454546,
+       "stated": 0.7237215909090907,
+       "wilson": [
+        0.6022864710044152,
+        0.7896927628068425
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.684931506849315,
+       "correctedHitRate": 0.7123287671232876,
+       "rawStatedPaired": 0.7253424657534245,
+       "correctedStatedPaired": 0.7349765800144916
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 74,
+       "hitRate": 0.8409090909090909,
+       "stated": 0.8668977272727271,
+       "wilson": [
+        0.7504968606350919,
+        0.9028018623836709
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.8082191780821918,
+       "correctedHitRate": 0.8082191780821918,
+       "rawStatedPaired": 0.867417808219178,
+       "correctedStatedPaired": 0.8900960132905585
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 78,
+       "hitRate": 0.8863636363636364,
+       "stated": 0.9579261363636369,
+       "wilson": [
+        0.8033125457954653,
+        0.9370926736257992
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.863013698630137,
+       "correctedHitRate": 0.863013698630137,
+       "rawStatedPaired": 0.958465753424658,
+       "correctedStatedPaired": 0.9484189524839807
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.1871788193493151,
+      "corrected": 0.20174024254495818
+     }
+    }
+   }
+  },
+  "OpenRefine/OpenRefine": {
+   "status": "complete",
+   "included": false,
+   "countedIssues": 168,
+   "closedRead": 209,
+   "milestones": [
+    {
+     "number": 21,
+     "title": "3.9",
+     "due": "2024-11-30",
+     "issues": 86,
+     "doneByDue": 69,
+     "shareByDue": 0.8023255813953488,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 22,
+     "title": "3.10",
+     "due": "2026-03-04",
+     "issues": 46,
+     "doneByDue": 46,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    }
+   ],
+   "excludedWhy": "fewer than 200 counted issues"
+  },
+  "qgis/QGIS": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1617,
+   "closedRead": 2340,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 38,
+       "hitRate": 0.4222222222222222,
+       "stated": 0.5267055555555556,
+       "wilson": [
+        0.32542241309246966,
+        0.525390019773125
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.42857142857142855,
+       "correctedHitRate": 0.4935064935064935,
+       "rawStatedPaired": 0.5268961038961039,
+       "correctedStatedPaired": 0.41150592542883574
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 46,
+       "hitRate": 0.5111111111111111,
+       "stated": 0.720566666666667,
+       "wilson": [
+        0.40951565938168355,
+        0.6117968502089457
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5064935064935064,
+       "correctedHitRate": 0.6623376623376623,
+       "rawStatedPaired": 0.7206883116883119,
+       "correctedStatedPaired": 0.5495200565008301
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 57,
+       "hitRate": 0.6333333333333333,
+       "stated": 0.8668333333333332,
+       "wilson": [
+        0.530221128924694,
+        0.7255289861628577
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6363636363636364,
+       "correctedHitRate": 0.8051948051948052,
+       "rawStatedPaired": 0.8680259740259739,
+       "correctedStatedPaired": 0.6820273545486768
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 70,
+       "hitRate": 0.7777777777777778,
+       "stated": 0.9575888888888893,
+       "wilson": [
+        0.6815249725824009,
+        0.8512877671833321
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7792207792207793,
+       "correctedHitRate": 1.0,
+       "rawStatedPaired": 0.9580584415584419,
+       "correctedStatedPaired": 0.8037891245272797
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.258147648538961,
+      "corrected": 0.23394913854043647
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 36,
+       "hitRate": 0.4090909090909091,
+       "stated": 0.5192954545454548,
+       "wilson": [
+        0.3122659516625937,
+        0.513521055532403
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4246575342465753,
+       "correctedHitRate": 0.4931506849315068,
+       "rawStatedPaired": 0.5209246575342468,
+       "correctedStatedPaired": 0.3842564701368803
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 42,
+       "hitRate": 0.4772727272727273,
+       "stated": 0.7162386363636365,
+       "wilson": [
+        0.37606451443681693,
+        0.5803822373619323
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4794520547945205,
+       "correctedHitRate": 0.6027397260273972,
+       "rawStatedPaired": 0.7174863013698631,
+       "correctedStatedPaired": 0.49824991138612984
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 49,
+       "hitRate": 0.5568181818181818,
+       "stated": 0.8617329545454543,
+       "wilson": [
+        0.4528160324206779,
+        0.6560670880824492
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5342465753424658,
+       "correctedHitRate": 0.8493150684931506,
+       "rawStatedPaired": 0.8627397260273972,
+       "correctedStatedPaired": 0.606628454460416
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 56,
+       "hitRate": 0.6363636363636364,
+       "stated": 0.9548920454545455,
+       "wilson": [
+        0.5321109452578119,
+        0.7292085439496931
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6164383561643836,
+       "correctedHitRate": 1.0,
+       "rawStatedPaired": 0.955246575342466,
+       "correctedStatedPaired": 0.6892521562489118
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.31486916095890416,
+      "corrected": 0.2721236153753277
+     }
+    }
+   }
+  },
+  "zulip/zulip": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1400,
+   "closedRead": 1753,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 32,
+       "hitRate": 0.35555555555555557,
+       "stated": 0.526816666666667,
+       "wilson": [
+        0.2644371816701689,
+        0.4585001936516499
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.37662337662337664,
+       "correctedHitRate": 0.5324675324675324,
+       "rawStatedPaired": 0.5280129870129874,
+       "correctedStatedPaired": 0.40137903120842844
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 45,
+       "hitRate": 0.5,
+       "stated": 0.7270944444444447,
+       "wilson": [
+        0.39883544540986604,
+        0.601164554590134
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5324675324675324,
+       "correctedHitRate": 0.7532467532467533,
+       "rawStatedPaired": 0.7282532467532469,
+       "correctedStatedPaired": 0.5172355197487496
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 61,
+       "hitRate": 0.6777777777777778,
+       "stated": 0.8675499999999999,
+       "wilson": [
+        0.5756664407220551,
+        0.765333712728014
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7142857142857143,
+       "correctedHitRate": 0.8961038961038961,
+       "rawStatedPaired": 0.8682207792207796,
+       "correctedStatedPaired": 0.6443190506708893
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 72,
+       "hitRate": 0.8,
+       "stated": 0.9581388888888891,
+       "wilson": [
+        0.7058607285729566,
+        0.8695770303740351
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8311688311688312,
+       "correctedHitRate": 0.935064935064935,
+       "rawStatedPaired": 0.9585844155844155,
+       "correctedStatedPaired": 0.7864168575612508
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.23069764529220768,
+      "corrected": 0.214227169032705
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 32,
+       "hitRate": 0.36363636363636365,
+       "stated": 0.5159431818181818,
+       "wilson": [
+        0.27079145605030686,
+        0.4678890547421881
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.3972602739726027,
+       "correctedHitRate": 0.5342465753424658,
+       "rawStatedPaired": 0.5163082191780821,
+       "correctedStatedPaired": 0.36994855606161137
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 38,
+       "hitRate": 0.4318181818181818,
+       "stated": 0.7156079545454548,
+       "wilson": [
+        0.3333250852294768,
+        0.5360151701667708
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4657534246575342,
+       "correctedHitRate": 0.7671232876712328,
+       "rawStatedPaired": 0.7169863013698632,
+       "correctedStatedPaired": 0.4776700953300938
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 48,
+       "hitRate": 0.5454545454545454,
+       "stated": 0.8619090909090906,
+       "wilson": [
+        0.44169880685506685,
+        0.6454076895474348
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.589041095890411,
+       "correctedHitRate": 0.863013698630137,
+       "rawStatedPaired": 0.8627945205479448,
+       "correctedStatedPaired": 0.5634919825603759
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 60,
+       "hitRate": 0.6818181818181818,
+       "stated": 0.9555056818181819,
+       "wilson": [
+        0.5786503842476456,
+        0.7697756013623611
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7397260273972602,
+       "correctedHitRate": 1.0,
+       "rawStatedPaired": 0.9557054794520553,
+       "correctedStatedPaired": 0.6676545145741539
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.27920759417808244,
+      "corrected": 0.24873278987888517
+     }
+    }
+   }
+  },
+  "element-hq/element-web": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1303,
+   "closedRead": 2295,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 49,
+       "hitRate": 0.5444444444444444,
+       "stated": 0.5251777777777777,
+       "wilson": [
+        0.4418444949284148,
+        0.6434055434341024
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5844155844155844,
+       "correctedHitRate": 0.5974025974025974,
+       "rawStatedPaired": 0.5248116883116883,
+       "correctedStatedPaired": 0.478123917146288
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 62,
+       "hitRate": 0.6888888888888889,
+       "stated": 0.7268166666666667,
+       "wilson": [
+        0.5871698145125097,
+        0.7751428485281886
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6883116883116883,
+       "correctedHitRate": 0.7272727272727273,
+       "rawStatedPaired": 0.7265779220779219,
+       "correctedStatedPaired": 0.6922777306722444
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 76,
+       "hitRate": 0.8444444444444444,
+       "stated": 0.8679999999999998,
+       "wilson": [
+        0.755669687335892,
+        0.9050181099736166
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8441558441558441,
+       "correctedHitRate": 0.8831168831168831,
+       "rawStatedPaired": 0.8675454545454542,
+       "correctedStatedPaired": 0.8109230855364957
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 87,
+       "hitRate": 0.9666666666666667,
+       "stated": 0.9594000000000003,
+       "wilson": [
+        0.9065255864388708,
+        0.9885998163675604
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.974025974025974,
+       "correctedHitRate": 0.974025974025974,
+       "rawStatedPaired": 0.9594025974025977,
+       "correctedStatedPaired": 0.9659284351001103
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.15460194642857147,
+      "corrected": 0.16163796979412515
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 56,
+       "hitRate": 0.6363636363636364,
+       "stated": 0.5160284090909093,
+       "wilson": [
+        0.5321109452578119,
+        0.7292085439496931
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6575342465753424,
+       "correctedHitRate": 0.6575342465753424,
+       "rawStatedPaired": 0.5152739726027399,
+       "correctedStatedPaired": 0.5760089383666531
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 64,
+       "hitRate": 0.7272727272727273,
+       "stated": 0.7161079545454543,
+       "wilson": [
+        0.6261859859635164,
+        0.8093464960489922
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7397260273972602,
+       "correctedHitRate": 0.7534246575342466,
+       "rawStatedPaired": 0.7164452054794518,
+       "correctedStatedPaired": 0.678852659673211
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 71,
+       "hitRate": 0.8068181818181818,
+       "stated": 0.8619204545454541,
+       "wilson": [
+        0.7122274050169833,
+        0.875741445699903
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.821917808219178,
+       "correctedHitRate": 0.8904109589041096,
+       "rawStatedPaired": 0.8615136986301366,
+       "correctedStatedPaired": 0.7706089791192758
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 83,
+       "hitRate": 0.9431818181818182,
+       "stated": 0.9565227272727274,
+       "wilson": [
+        0.8737990064572213,
+        0.9754893334671705
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.9315068493150684,
+       "correctedHitRate": 0.9452054794520548,
+       "rawStatedPaired": 0.9564931506849319,
+       "correctedStatedPaired": 0.9413319732328917
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.1614619058219176,
+      "corrected": 0.16651078178177356
+     }
+    }
+   }
+  },
+  "spyder-ide/spyder": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 1315,
+   "closedRead": 2128,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 31,
+       "hitRate": 0.34444444444444444,
+       "stated": 0.5482166666666668,
+       "wilson": [
+        0.2544576592146297,
+        0.44716720651655983
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.37662337662337664,
+       "correctedHitRate": 0.6233766233766234,
+       "rawStatedPaired": 0.5522337662337661,
+       "correctedStatedPaired": 0.2735674989299067
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 42,
+       "hitRate": 0.4666666666666667,
+       "stated": 0.7409499999999999,
+       "wilson": [
+        0.3670825183252626,
+        0.5689799529028493
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5064935064935064,
+       "correctedHitRate": 0.8051948051948052,
+       "rawStatedPaired": 0.7441168831168832,
+       "correctedStatedPaired": 0.41449118586636563
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 54,
+       "hitRate": 0.6,
+       "stated": 0.8765166666666665,
+       "wilson": [
+        0.4967011780834921,
+        0.6951114082321718
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6363636363636364,
+       "correctedHitRate": 0.8961038961038961,
+       "rawStatedPaired": 0.8782207792207791,
+       "correctedStatedPaired": 0.555945018061255
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 67,
+       "hitRate": 0.7444444444444445,
+       "stated": 0.9626222222222225,
+       "wilson": [
+        0.645621572349918,
+        0.823253638643927
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7662337662337663,
+       "correctedHitRate": 0.948051948051948,
+       "rawStatedPaired": 0.9635909090909093,
+       "correctedStatedPaired": 0.7220788675918868
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.26552888068181807,
+      "corrected": 0.22536880385030383
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 25,
+       "hitRate": 0.2840909090909091,
+       "stated": 0.5309886363636365,
+       "wilson": [
+        0.20044636326587595,
+        0.3857977788222411
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.3287671232876712,
+       "correctedHitRate": 0.6027397260273972,
+       "rawStatedPaired": 0.5332465753424658,
+       "correctedStatedPaired": 0.20920587276984204
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 39,
+       "hitRate": 0.4431818181818182,
+       "stated": 0.7302215909090912,
+       "wilson": [
+        0.3439329119175508,
+        0.5471839675793222
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.4794520547945205,
+       "correctedHitRate": 0.7671232876712328,
+       "rawStatedPaired": 0.732787671232877,
+       "correctedStatedPaired": 0.35748945065498955
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 43,
+       "hitRate": 0.48863636363636365,
+       "stated": 0.8697045454545456,
+       "wilson": [
+        0.38687686309205005,
+        0.5913465128073245
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5205479452054794,
+       "correctedHitRate": 0.8904109589041096,
+       "rawStatedPaired": 0.871205479452055,
+       "correctedStatedPaired": 0.42455095150085714
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 50,
+       "hitRate": 0.5681818181818182,
+       "stated": 0.9587443181818187,
+       "wilson": [
+        0.46398482983322936,
+        0.6666749147705233
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.589041095890411,
+       "correctedHitRate": 0.9041095890410958,
+       "rawStatedPaired": 0.9594246575342469,
+       "correctedStatedPaired": 0.531728637563233
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.328741802226027,
+      "corrected": 0.25956336951211273
+     }
+    }
+   }
+  },
+  "jupyterlab/jupyterlab": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 935,
+   "closedRead": 1006,
+   "milestones": [
+    {
+     "number": 72,
+     "title": "4.1.0",
+     "due": "2024-02-05",
+     "issues": 49,
+     "doneByDue": 48,
+     "shareByDue": 0.9795918367346939,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 76,
+     "title": "4.2.0",
+     "due": "2024-05-06",
+     "issues": 23,
+     "doneByDue": 21,
+     "shareByDue": 0.9130434782608695,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 82,
+     "title": "4.5.0",
+     "due": "2025-11-04",
+     "issues": 27,
+     "doneByDue": 23,
+     "shareByDue": 0.8518518518518519,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    }
+   ],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 41,
+       "hitRate": 0.45555555555555555,
+       "stated": 0.5387222222222225,
+       "wilson": [
+        0.3565944565658975,
+        0.5581555050715851
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.4935064935064935,
+       "correctedHitRate": 0.5974025974025974,
+       "rawStatedPaired": 0.5373766233766237,
+       "correctedStatedPaired": 0.4223647778840022
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 54,
+       "hitRate": 0.6,
+       "stated": 0.7381499999999998,
+       "wilson": [
+        0.4967011780834921,
+        0.6951114082321718
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6233766233766234,
+       "correctedHitRate": 0.7272727272727273,
+       "rawStatedPaired": 0.7392792207792206,
+       "correctedStatedPaired": 0.5855351285639625
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 67,
+       "hitRate": 0.7444444444444445,
+       "stated": 0.8745111111111113,
+       "wilson": [
+        0.645621572349918,
+        0.823253638643927
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7402597402597403,
+       "correctedHitRate": 0.8571428571428571,
+       "rawStatedPaired": 0.8745000000000002,
+       "correctedStatedPaired": 0.7448138259606321
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 81,
+       "hitRate": 0.9,
+       "stated": 0.9621055555555555,
+       "wilson": [
+        0.8207564910060137,
+        0.9464938542566417
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8831168831168831,
+       "correctedHitRate": 0.935064935064935,
+       "rawStatedPaired": 0.9618311688311689,
+       "correctedStatedPaired": 0.93056209417309
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.20350493831168817,
+      "corrected": 0.20358119030353028
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 42,
+       "hitRate": 0.4772727272727273,
+       "stated": 0.528346590909091,
+       "wilson": [
+        0.37606451443681693,
+        0.5803822373619323
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5753424657534246,
+       "correctedHitRate": 0.5753424657534246,
+       "rawStatedPaired": 0.5256232876712329,
+       "correctedStatedPaired": 0.40099808399446724
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 49,
+       "hitRate": 0.5568181818181818,
+       "stated": 0.7213920454545456,
+       "wilson": [
+        0.4528160324206779,
+        0.6560670880824492
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6164383561643836,
+       "correctedHitRate": 0.726027397260274,
+       "rawStatedPaired": 0.7204383561643837,
+       "correctedStatedPaired": 0.5375565011672957
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 60,
+       "hitRate": 0.6818181818181818,
+       "stated": 0.8654715909090906,
+       "wilson": [
+        0.5786503842476456,
+        0.7697756013623611
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.7123287671232876,
+       "correctedHitRate": 0.8767123287671232,
+       "rawStatedPaired": 0.8650753424657535,
+       "correctedStatedPaired": 0.6710077345536519
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 69,
+       "hitRate": 0.7840909090909091,
+       "stated": 0.9568977272727271,
+       "wilson": [
+        0.6872227423488249,
+        0.8571928601668108
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.8082191780821918,
+       "correctedHitRate": 0.958904109589041,
+       "rawStatedPaired": 0.9567191780821919,
+       "correctedStatedPaired": 0.8117451176006777
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.22317387585616433,
+      "corrected": 0.2399627328001829
+     }
+    }
+   }
+  },
+  "sympy/sympy": {
+   "status": "complete",
+   "included": true,
+   "countedIssues": 797,
+   "closedRead": 820,
+   "milestones": [],
+   "horizons": {
+    "14": {
+     "origins": 90,
+     "levels": {
+      "0.5": {
+       "n": 90,
+       "hits": 51,
+       "hitRate": 0.5666666666666667,
+       "stated": 0.5516722222222221,
+       "wilson": [
+        0.4636391101764269,
+        0.664235947367349
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.5844155844155844,
+       "correctedHitRate": 0.6103896103896104,
+       "rawStatedPaired": 0.5523961038961039,
+       "correctedStatedPaired": 0.5079044589208646
+      },
+      "0.7": {
+       "n": 90,
+       "hits": 60,
+       "hitRate": 0.6666666666666666,
+       "stated": 0.7418666666666667,
+       "wilson": [
+        0.5642212433918371,
+        0.7554664004676025
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.6883116883116883,
+       "correctedHitRate": 0.7662337662337663,
+       "rawStatedPaired": 0.7411428571428569,
+       "correctedStatedPaired": 0.5980866157368182
+      },
+      "0.85": {
+       "n": 90,
+       "hits": 69,
+       "hitRate": 0.7666666666666667,
+       "stated": 0.8840944444444447,
+       "wilson": [
+        0.6694810141144782,
+        0.8420192160606255
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.7792207792207793,
+       "correctedHitRate": 0.9090909090909091,
+       "rawStatedPaired": 0.8828116883116883,
+       "correctedStatedPaired": 0.7102289874000002
+      },
+      "0.95": {
+       "n": 90,
+       "hits": 76,
+       "hitRate": 0.8444444444444444,
+       "stated": 0.9625722222222223,
+       "wilson": [
+        0.755669687335892,
+        0.9050181099736166
+       ],
+       "paired": 77,
+       "rawHitRatePaired": 0.8571428571428571,
+       "correctedHitRate": 0.961038961038961,
+       "rawStatedPaired": 0.9628896103896104,
+       "correctedStatedPaired": 0.8242218653406835
+      }
+     },
+     "brier": {
+      "n": 308,
+      "raw": 0.19346029139610388,
+      "corrected": 0.19721550063605178
+     }
+    },
+    "28": {
+     "origins": 88,
+     "levels": {
+      "0.5": {
+       "n": 88,
+       "hits": 48,
+       "hitRate": 0.5454545454545454,
+       "stated": 0.5342954545454547,
+       "wilson": [
+        0.44169880685506685,
+        0.6454076895474348
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.5616438356164384,
+       "correctedHitRate": 0.6164383561643836,
+       "rawStatedPaired": 0.534541095890411,
+       "correctedStatedPaired": 0.49543550310998347
+      },
+      "0.7": {
+       "n": 88,
+       "hits": 56,
+       "hitRate": 0.6363636363636364,
+       "stated": 0.7282727272727275,
+       "wilson": [
+        0.5321109452578119,
+        0.7292085439496931
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.6712328767123288,
+       "correctedHitRate": 0.7671232876712328,
+       "rawStatedPaired": 0.7282671232876713,
+       "correctedStatedPaired": 0.5844841868947898
+      },
+      "0.85": {
+       "n": 88,
+       "hits": 60,
+       "hitRate": 0.6818181818181818,
+       "stated": 0.8685738636363635,
+       "wilson": [
+        0.5786503842476456,
+        0.7697756013623611
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.726027397260274,
+       "correctedHitRate": 0.9315068493150684,
+       "rawStatedPaired": 0.8680821917808218,
+       "correctedStatedPaired": 0.6462408110461202
+      },
+      "0.95": {
+       "n": 88,
+       "hits": 67,
+       "hitRate": 0.7613636363636364,
+       "stated": 0.960352272727273,
+       "wilson": [
+        0.6625715944992514,
+        0.8382907598151335
+       ],
+       "paired": 73,
+       "rawHitRatePaired": 0.8082191780821918,
+       "correctedHitRate": 0.9452054794520548,
+       "rawStatedPaired": 0.9607328767123288,
+       "correctedStatedPaired": 0.7288350143264124
+      }
+     },
+     "brier": {
+      "n": 292,
+      "raw": 0.2185982303082193,
+      "corrected": 0.2280730337350644
+     }
+    }
+   }
+  },
+  "pallets/flask": {
+   "status": "complete",
+   "included": false,
+   "countedIssues": 40,
+   "closedRead": 130,
+   "milestones": [],
+   "excludedWhy": "fewer than 200 counted issues"
+  },
+  "pallets/click": {
+   "status": "complete",
+   "included": false,
+   "countedIssues": 171,
+   "closedRead": 266,
+   "milestones": [
+    {
+     "number": 23,
+     "title": "8.1.8",
+     "due": "2024-12-21",
+     "issues": 15,
+     "doneByDue": 15,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 15,
+     "title": "8.2.0",
+     "due": "2025-05-10",
+     "issues": 33,
+     "doneByDue": 26,
+     "shareByDue": 0.7878787878787878,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 24,
+     "title": "8.2.1",
+     "due": "2025-05-20",
+     "issues": 11,
+     "doneByDue": 11,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 25,
+     "title": "8.2.2",
+     "due": "2025-08-02",
+     "issues": 12,
+     "doneByDue": 10,
+     "shareByDue": 0.8333333333333334,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 27,
+     "title": "8.3.0",
+     "due": "2025-09-18",
+     "issues": 13,
+     "doneByDue": 13,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 28,
+     "title": "8.3.1",
+     "due": "2025-11-15",
+     "issues": 11,
+     "doneByDue": 7,
+     "shareByDue": 0.6363636363636364,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": false,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 29,
+     "title": "8.3.2",
+     "due": "2026-04-03",
+     "issues": 10,
+     "doneByDue": 8,
+     "shareByDue": 0.8,
+     "allByDue": false,
+     "allByDue7": false,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 30,
+     "title": "8.3.3",
+     "due": "2026-04-22",
+     "issues": 10,
+     "doneByDue": 9,
+     "shareByDue": 0.9,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 31,
+     "title": "8.4.0",
+     "due": "2026-05-17",
+     "issues": 23,
+     "doneByDue": 22,
+     "shareByDue": 0.9565217391304348,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 32,
+     "title": "8.4.1",
+     "due": "2026-05-22",
+     "issues": 8,
+     "doneByDue": 8,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    },
+    {
+     "number": 34,
+     "title": "8.4.2",
+     "due": "2026-06-24",
+     "issues": 13,
+     "doneByDue": 12,
+     "shareByDue": 0.9230769230769231,
+     "allByDue": false,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": false
+    },
+    {
+     "number": 33,
+     "title": "8.5.0",
+     "due": "2026-08-26",
+     "issues": 22,
+     "doneByDue": 22,
+     "shareByDue": 1.0,
+     "allByDue": true,
+     "allByDue7": true,
+     "allByDue30": true,
+     "stillOpen": 0,
+     "milestoneClosedWithin1Day": true
+    }
+   ],
+   "excludedWhy": "fewer than 200 counted issues"
+  }
+ },
+ "grading": {
+  "gradable": false,
+  "why": "fetch not complete"
+ },
+ "preliminary": {
+  "repos": 18,
+  "gradable": true,
+  "P1": {
+   "held": true,
+   "meanRawHit85_h14": 0.7617283950617284,
+   "meanStated85_h14": 0.869550925925926
+  },
+  "P2": {
+   "held": true,
+   "reposBelowStated": 17,
+   "repos": 18
+  },
+  "P3": {
+   "held": true,
+   "shortfall_h14": 0.10782253086419757,
+   "shortfall_h28": 0.16217392676767672
+  },
+  "P4": {
+   "held": true,
+   "pairedRepos": 18,
+   "meanRawHitPaired": 0.7582972582972582,
+   "meanCorrectedHit": 0.8441558441558442
+  },
+  "P5": {
+   "held": true,
+   "reposBrierBetter": 6,
+   "reposWithBrier": 18
+  },
+  "P6": {
+   "held": true,
+   "milestones": 49,
+   "allByDue": 17,
+   "allByDue7": 25,
+   "allByDue30": 33,
+   "medianShareByDue": 0.9565217391304348
+  }
+ }
+}
